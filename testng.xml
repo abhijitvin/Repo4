@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="BasicTestSuite" parallel="methods" thread-count="2">
+
+    <!-- Extent report listener (records pass, fail, skip and screenshots) -->
+    <listeners>
+        <listener class-name="tester.TestListener"/>
+    </listeners>
+
+    <test name="SmokeTests">
+        <classes>
+
+            <class name="tester.ThreadTest1">
+                <methods>
+                    <include name="myTest1"/>
+                    <include name="myTest2"/>
+                </methods>
+            </class>
+
+            <class name="tester.TestHeadlessMode">
+                <methods>
+                    <include name="testHeadedMode"/>
+                    <include name="testHeadlessMode"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+
+</suite>
