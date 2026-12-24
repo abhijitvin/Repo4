@@ -15,7 +15,7 @@ public class DriverFactory {
 
         if(runHeadless)
         {
-           options.addArguments("--Headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1920,1080");
+           options.addArguments("--headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1920,1080");
         }
         else {
             options.addArguments("--start-maximized");
