@@ -27,7 +27,8 @@ public class ThreadTest1 extends BaseTest {
     {
 
        // driver=new ChromeDriver();
-        DriverFactory.setDriver(true).get("https://www.google.com");
+      //  DriverFactory.setDriver(true);
+        DriverFactory.setDriver(false).get("https://www.google.com");
        // tdriver.set(driver);
     //    getDriver().get("https://www.google.com");
         System.out.println(DriverFactory.getDriver().getTitle());
@@ -43,7 +44,8 @@ public class ThreadTest1 extends BaseTest {
         //System.out.println(getDriver().getTitle());
        // getDriver().quit();
 
-        DriverFactory.setDriver(true).get("https://www.bing.com");
+       // DriverFactory.setDriver(true);
+        DriverFactory.setDriver(false).get("https://www.bing.com");
         System.out.println(DriverFactory.getDriver().getTitle());
 
     }

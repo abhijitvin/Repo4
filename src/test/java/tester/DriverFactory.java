@@ -13,7 +13,7 @@ public class DriverFactory {
 
         if(headless)
         {
-           options.addArguments("--Headless","--no-sandbox","--disable-dev-shm-usage","--window-size=1920,1080");
+           options.addArguments("--Headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1920,1080");
         }
         else {
             options.addArguments("--start-maximized");
@@ -21,7 +21,7 @@ public class DriverFactory {
 
         WebDriver driver=new ChromeDriver();
         tdriver.set(driver);
-        return driver;
+       return driver;
     }
 
     public static WebDriver getDriver()

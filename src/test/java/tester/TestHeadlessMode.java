@@ -31,7 +31,7 @@ public class TestHeadlessMode extends BaseTest {
     {
 //        driver =new ChromeDriver();
 //        tdriver.set(driver);
-        DriverFactory.setDriver(true).get("https://www.amazon.in/");
+        DriverFactory.setDriver(true).get("https://www.amazon.in/");;
         System.out.println(DriverFactory.getDriver().getTitle());
 
         System.out.println("Headed Mode Executed - Test Pass");
@@ -44,7 +44,8 @@ public class TestHeadlessMode extends BaseTest {
 //        options.addArguments("--Headless");
 //        driver=new ChromeDriver(options);
 //        tdriver.set(driver);
-        DriverFactory.setDriver(true).get("https://www.amazon.in/");
+        DriverFactory.setDriver(true).get("https://www.amazon.in/");;
+       // DriverFactory.getDriver()
         System.out.println(DriverFactory.getDriver().getTitle());
         System.out.println("Headless Mode Executed - Test Pass");
 
