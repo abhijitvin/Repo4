@@ -9,9 +9,11 @@ public class DriverFactory {
 
     public static WebDriver setDriver(boolean headless)
     {
+        // GitHub Actions sets CI=true automatically, so the pipeline always runs headless
+        boolean runHeadless = headless || "true".equalsIgnoreCase(System.getenv("CI"));
         ChromeOptions options=new ChromeOptions();
 
-        if(headless)
+        if(runHeadless)
         {
            options.addArguments("--Headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1920,1080");
         }
@@ -19,7 +21,7 @@ public class DriverFactory {
             options.addArguments("--start-maximized");
         }
 
-        WebDriver driver=new ChromeDriver();
+        WebDriver driver=new ChromeDriver(options);
         tdriver.set(driver);
        return driver;
     }
