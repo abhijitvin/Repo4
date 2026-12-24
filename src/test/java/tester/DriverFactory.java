@@ -23,7 +23,7 @@ public class DriverFactory {
 
         WebDriver driver=new ChromeDriver(options);
         tdriver.set(driver);
-       return driver;
+        return driver;
     }
 
     public static WebDriver getDriver()
@@ -36,7 +36,7 @@ public class DriverFactory {
         WebDriver driver=tdriver.get();
         if(driver !=null)
         {
-            driver.quit();
+            driver.close();
             tdriver.remove();
         }
     }
