@@ -31,7 +31,7 @@ public class TestHeadlessMode extends BaseTest {
     {
 //        driver =new ChromeDriver();
 //        tdriver.set(driver);
-        DriverFactory.setDriver(false).get("https://www.amazon.in/");
+        DriverFactory.setDriver(true).get("https://www.amazon.in/");
         System.out.println(DriverFactory.getDriver().getTitle());
 
         System.out.println("Headed Mode Executed - Test Pass");
