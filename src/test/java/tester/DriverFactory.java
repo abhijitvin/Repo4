@@ -13,7 +13,7 @@ public class DriverFactory {
 
         if(headless)
         {
-           options.addArguments("--Headless");
+           options.addArguments("--Headless","--no-sandbox","--disable-dev-shm-usage","--window-size=1920,1080");
         }
         else {
             options.addArguments("--start-maximized");
