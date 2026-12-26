@@ -36,7 +36,7 @@ public class DriverFactory {
         WebDriver driver=tdriver.get();
         if(driver !=null)
         {
-            driver.quit();
+            driver.close();
             tdriver.remove();
         }
     }
