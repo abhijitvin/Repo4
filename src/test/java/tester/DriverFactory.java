@@ -7,10 +7,10 @@ import org.openqa.selenium.chrome.ChromeOptions;
 public class DriverFactory {
     private static final ThreadLocal<WebDriver> tdriver=new ThreadLocal<>();
 
-    public static WebDriver setDriver(boolean headless)
+    public static WebDriver setDriver(boolean runHeadless)
     {
         // GitHub Actions sets CI=true automatically, so the pipeline always runs headless
-        boolean runHeadless = headless || "true".equalsIgnoreCase(System.getenv("CI"));
+        //boolean runHeadless = headless || "true".equalsIgnoreCase(System.getenv("CI"));
         ChromeOptions options=new ChromeOptions();
 
         if(runHeadless)
