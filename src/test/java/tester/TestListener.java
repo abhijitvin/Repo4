@@ -15,6 +15,11 @@ public class TestListener implements ITestListener {
     private static final ThreadLocal<ExtentTest> test = new ThreadLocal<>();   // one per thread
 
     @Override
+    public void onStart(ITestContext context) {
+        System.out.println(">>> TestListener on Start...");
+    }
+
+    @Override
     public void onTestStart(ITestResult result) {
         test.set(extent.createTest(result.getMethod().getMethodName()));
     }
@@ -42,6 +47,8 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onFinish(ITestContext context) {
+        System.out.println(">>> TestListener onFinish, flushing report");
         extent.flush();       // writes the HTML file
     }
+
 }
